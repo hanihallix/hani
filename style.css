@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400..700&display=swap');
 /* الساعة 13 — الهوية المعتمدة (كحلي/دهبي) */
 :root{
   --wrap:1120px;
@@ -7,7 +8,7 @@
   --text:#F7F1DE; --muted:#AEBBD2;
   --shadow:0 22px 50px rgba(3,10,24,.55);
   --display:'Aref Ruqaa','Cairo',serif;
-  --name:'Amiri','Aref Ruqaa','Cairo',serif;
+  --name:'Reem Kufi','Aref Ruqaa','Cairo',serif;
   --body:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif;
   --radius:18px;
   --glow:radial-gradient(60% 55% at 75% 0%,rgba(201,162,39,.20),transparent 70%);
