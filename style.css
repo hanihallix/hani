@@ -148,6 +148,7 @@ section.block{padding:54px 0;border-top:1px solid var(--line)}
 @media (max-width:860px){.about-grid{grid-template-columns:1fr}}
 .avatar-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;text-align:center}
 .avatar-card svg{width:130px;height:130px;margin:0 auto 14px}
+.avatar-card .ic svg{width:46px;height:46px;margin:0 auto 10px;stroke:var(--gold);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .prose h2{font-family:var(--display);font-size:26px;margin:0 0 12px}
 .prose p{color:var(--muted);margin:0 0 16px}
 .prose strong{color:var(--text)}
